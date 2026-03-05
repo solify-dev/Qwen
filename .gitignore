@@ -4,8 +4,9 @@ build
 .coverage_*
 *.egg-info
 *~
-.vscode/
 .idea/
 .DS_Store
 
 /private/
+config.bat
+node_modules
